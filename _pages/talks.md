@@ -12,6 +12,8 @@ author_profile: true
 Upcoming Talks
 ======
 
+* Title TBA. *Georgia Institute of Technology, Atlanta, GA, December 14, 2026.*
+
 * Machine Learning in Alzheimer's Disease and Aging. *Southern Illinois University School of Medicine, PHSL Seminar, Carbondale, IL, April 30, 2027.*
 
 
