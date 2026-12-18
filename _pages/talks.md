@@ -18,7 +18,7 @@ Upcoming Talks
 Invited Talks
 ======
 
-* Triangulating Brain and Behavior. *Georgia Institute of Technology, Atlanta, GA, Dec. 2026.*
+* Triangulating Brain and Behavior. *School of Psychology, Georgia Institute of Technology, Atlanta, GA, Dec. 2026.*
 
 * Mapping Brain Ageing with Multimodal Imaging. *[Dementia Researcher Research Showcase](https://www.dementiaresearcher.nihr.ac.uk/event/research-showcase-mapping-brain-ageing-with-multimodal-imaging/), online / livestream, Oct. 2026.*
 
