@@ -21,8 +21,6 @@ I also mentor Harvard-affiliated students on computational research projects wit
 
 ## Upcoming Talks
 
-* **Dec 14, 2026** · Georgia Institute of Technology — Title TBA *(Atlanta, GA / In person)*
-
-* **Apr 30, 2027** · Southern Illinois University School of Medicine, PHSL Seminar — Machine Learning in Alzheimer's Disease and Aging *(Carbondale, IL / In person)*
+* **Apr 30, 2027** · Southern Illinois University School of Medicine, PHSL Seminar — Machine Learning in Alzheimer's Disease and Aging *(Remote)*
 
 [More talks & presentations →](/talks/)
