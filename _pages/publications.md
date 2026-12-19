@@ -31,7 +31,7 @@ West, M., Magdamo, C., **Cheng, Y.**, He, Y., & Das, S. (2024). Leveraging Pre-t
 
 Korponay, C., Cohen-Gilbert, J. E., **Cheng, Y.**, Kumar, P., Harnett, N. G., Medina, A. A., Forester, B. P., Ressler, K. J., Demsar, J., Frederick, B. B., Beckmann, C. F., Harper, D. G., & Nickerson, L. D. (2025). Disentangling large-scale brain dynamics and their links to behavior during the emotional face matching task. *Communications Biology*, 8, 1176. \[[DOI](https://doi.org/10.1038/s42003-025-08543-5)\]
 
-Liu, P., Zemlyanker, D., Gopinath, K., **Cheng, Y.**, He, Y., Izquierdo-Garcia, D., Gomez-Isla, T., Das, S., Nasr, S., Sheth, K. N., Rosen, M. S., Kimberly, W. T., de Havenon, A., Shen, F. X., & Iglesias, J. E. (2025). The normalizing properties of intracranial volume across race and sex. *Brain Communications*, 7(4), fcaf271. \[[DOI](https://doi.org/10.1093/braincomms/fcaf271)\]
+Liu, P., Zemlyanker, D., Gopinath, K., **Cheng, Y.**, He, Y., Izquierdo-Garcia, D., Gomez-Isla, T., Das, S., Nasr, S., Sheth, K. N., Rosen, M. S., Kimberly, W. T., de Havenon, A., Shen, F. X., & Iglesias, J. E. (2025). The normalizing properties of intracranial volume across race and sex. *Brain Communications*, 7(4), fcaf271. \[[DOI](https://doi.org/10.1093/braincomms/fcaf271)\] \[[PDF](https://lilianyou.github.io/files/2025_liu_brain_comm.pdf)\]
 
 **Cheng, Y.**\*, Malekar, M.\*, He, Y.\*, Bommareddy, A., Magdamo, C., Singh, A., Westover, B., Mukerji, S. S., Dickson, J., & Das, S. (2025). High-Throughput Phenotyping of the Symptoms of Alzheimer Disease and Related Dementias Using Large Language Models: Cross-Sectional Study. *JMIR AI*, 4(1). \[[DOI](https://doi.org/10.2196/66926)\]
 
